@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>$Raffle | BNB链上首个抽奖代币</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top, #121212, #000);
+      color: #fff;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    .bnb-bg {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      width: 450px;
+      height: 450px;
+      transform: translate(-50%, -50%) scale(1);
+      opacity: 0.25;
+      z-index: 0;
+      animation: spin 30s linear infinite, glow 3s ease-in-out infinite alternate, pulse 6s ease-in-out infinite;
+      filter: drop-shadow(0 0 30px #f3ba2f) drop-shadow(0 0 80px #f3ba2f);
+    }
+
+    @keyframes spin {
+      from { transform: translate(-50%, -50%) rotate(0deg) scale(1); }
+      to { transform: translate(-50%, -50%) rotate(360deg) scale(1); }
+    }
+
+    @keyframes glow {
+      from { opacity: 0.2; filter: drop-shadow(0 0 20px #f3ba2f); }
+      to { opacity: 0.4; filter: drop-shadow(0 0 80px #f5d87e); }
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: translate(-50%, -50%) scale(1); }
+      50% { transform: translate(-50%, -50%) scale(1.1); }
+    }
+
+    header, section, footer {
+      position: relative;
+      z-index: 2;
+    }
+
+    header {
+      text-align: center;
+      padding: 80px 20px;
+    }
+    header h1 {
+      font-size: 3em;
+      background: linear-gradient(90deg, #f3ba2f, #f5d87e);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    header p {
+      font-size: 1.2em;
+      color: #f5d87e;
+    }
+    section {
+      padding: 60px 20px;
+      text-align: center;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .how-it-works {
+      background: #1a1a1a;
+      border-radius: 12px;
+      padding: 40px;
+      box-shadow: 0 0 30px rgba(243,186,47,0.1);
+    }
+    .how-it-works h2 {
+      font-size: 2em;
+      margin-bottom: 20px;
+      color: #f3ba2f;
+    }
+    .how-it-works p {
+      line-height: 1.6em;
+      color: #f1e7b6;
+    }
+    .prizes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+    .prize {
+      background: #0d0d0d;
+      border: 1px solid #f3ba2f33;
+      border-radius: 12px;
+      padding: 25px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 0 20px rgba(243,186,47,0.05);
+    }
+    .prize:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 40px rgba(243,186,47,0.3);
+    }
+    .prize h3 {
+      color: #f3ba2f;
+    }
+    .prize p {
+      color: #f5d87e;
+    }
+    footer {
+      text-align: center;
+      padding: 50px;
+      color: #f1e7b6;
+      border-top: 1px solid #f3ba2f33;
+    }
+  </style>
+</head>
+<body>
+  <svg class="bnb-bg" viewBox="0 0 250 250" xmlns="http://www.w3.org/2000/svg">
+    <polygon fill="#f3ba2f" points="125,0 155,30 95,30"/>
+    <polygon fill="#f3ba2f" points="220,95 250,125 220,155 190,125"/>
+    <polygon fill="#f3ba2f" points="125,220 155,250 95,250"/>
+    <polygon fill="#f3ba2f" points="30,95 0,125 30,155 60,125"/>
+    <rect fill="#f3ba2f" x="95" y="95" width="60" height="60"/>
+  </svg>
+
+  <header>
+    <h1>$Raffle</h1>
+    <p>BNB链上首个抽奖代币</p>
+    <p>每达到100K市值，就会随机抽取一位持币者赢取奖品</p>
+  </header>
+
+  <section class="how-it-works">
+    <h2>工作原理</h2>
+    <p>每当$Raffle的市值每增加<strong>100,000美元</strong>，系统会随机抽取一位持币者赢取相应奖品。随着市值不断提升，奖品的价值也会逐步增加——最终大奖将在<strong>1000万市值</strong>时送出一辆BMW M4！</p>
+    <p>无需连接钱包、无需填写表单，只需持有$Raffle并见证市值不断攀升。</p>
+  </section>
+
+  <section>
+    <h2 style="color:#f3ba2f;">奖励等级</h2>
+    <div class="prizes">
+      <div class="prize"><h3>100K 市值</h3><p>🎉 3 BNB</p></div>
+      <div class="prize"><h3>200K 市值</h3><p>💎 1 BNB + 定制$Raffle连帽衫</p></div>
+      <div class="prize"><h3>300K 市值</h3><p>🖥️ 高性能游戏电脑</p></div>
+      <div class="prize"><h3>400K 市值</h3><p>✈️ 双人迪拜之旅（机票+酒店）</p></div>
+      <div class="prize"><h3>500K 市值</h3><p>📱 iPhone 16 Pro Max</p></div>
+      <div class="prize"><h3>600K 市值</h3><p>🕹️ PlayStation 6 套装 + 1 BNB</p></div>
+      <div class="prize"><h3>700K 市值</h3><p>⌚ 劳力士蚝式恒动腕表</p></div>
+      <div class="prize"><h3>800K 市值</h3><p>🏝️ 加勒比海豪华度假</p></div>
+      <div class="prize"><h3>900K 市值</h3><p>🏡 六个月豪华公寓租金全包</p></div>
+      <div class="prize"><h3>1M 市值</h3><p>🚘 Tesla Model 3 性能版</p></div>
+      <div class="prize"><h3>2M 市值</h3><p>💰 向五位持币者各赠送2 BNB（共10 BNB）</p></div>
+      <div class="prize"><h3>3M 市值</h3><p>🖥️ 顶级创作者工作室套装</p></div>
+      <div class="prize"><h3>4M 市值</h3><p>🏖️ 双人欧洲度假</p></div>
+      <div class="prize"><h3>5M 市值</h3><p>🏍️ 定制哈雷摩托</p></div>
+      <div class="prize"><h3>6M 市值</h3><p>💎 20 BNB + 黄金项链</p></div>
+      <div class="prize"><h3>7M 市值</h3><p>🏠 房屋首付</p></div>
+      <div class="prize"><h3>8M 市值</h3><p>🚤 私人游艇体验</p></div>
+      <div class="prize"><h3>9M 市值</h3><p>💼 一位幸运持币者获得50 BNB</p></div>
+      <div class="prize"><h3>10M 市值</h3><p>🏎️ BMW M4 —— 终极大奖</p></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 $Raffle —— 为所有持币者打造</p>
+  </footer>
+</body>
+</html>
